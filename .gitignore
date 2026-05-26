@@ -1,0 +1,33 @@
+# dependencies
+node_modules/
+
+# build
+dist/
+build/
+*.tsbuildinfo
+
+# env (секреты — не в репозиторий)
+.env
+.env.local
+.env.*.local
+
+# logs
+logs/
+*.log
+npm-debug.log*
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+# test / coverage
+coverage/
+
+# prisma
+backend/prisma/*.db
+backend/prisma/*.db-journal
+
+# vite
+frontend/dist/
